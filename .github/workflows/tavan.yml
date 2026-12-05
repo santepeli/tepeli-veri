@@ -1,0 +1,44 @@
+# Kıdem tazminatı tavanı: Ocak ve Temmuz boyunca her sabah ÇSGB belgelerini okur. Yıllar tablosu ile dönem belgesindeki
+# katsayılarla hesap aynı tutarı verirse kidem-tavani.json'a yeni dönemi yazar ve commit eder; GitHub Pages yayınlar.
+# Uyuşmazlık, eksik belge ya da ayın 20'sinden sonra hâlâ yeni tavan yoksa iş hata verir (GitHub e-posta bildirimi);
+# hiçbir şey yazılmaz. Ücretsiz: herkese açık depoda GitHub Actions + Pages.
+name: tavan
+
+on:
+  schedule:
+    - cron: "15 5 * 1,7 *" # Ocak ve Temmuz, her gün 05:15 UTC (08:15 TR)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tavan-kontrol*.mjs", "test-veri/**", ".github/workflows/tavan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tavan
+  cancel-in-progress: false
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 20
+      - name: PDF okuyucu
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Testler
+        run: node --test tavan-kontrol.test.mjs
+      - name: ÇSGB kontrolü (iki belge aynıysa yazar)
+        run: node tavan-kontrol.mjs --yaz
+      - name: Commit
+        run: |
+          if git diff --quiet -- kidem-tavani.json; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "tavan-kontrol"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kidem-tavani.json
+          git commit -m "Kıdem tavanı: yeni dönem (ÇSGB tablosu = katsayılarla hesap)"
+          git push

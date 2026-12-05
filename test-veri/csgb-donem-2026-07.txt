@@ -1,0 +1,62 @@
+                                   KIDEM TAZMİNATI
+
+1475 Sayılı İş Kanununun 14 üncü Maddesinin 2762 Sayılı Kanunla değişik 13 üncü Fıkrası gereğince; bu Kanuna tabi
+işçilerin kıdem tazminatlarının yıllık miktarı en yüksek devlet memuruna bir hizmet yılı için ödenecek azami emeklilik
+ikramiyesini geçememektedir.
+12.9.1980 - 31.12 1982 döneminde ise 2320 Sayılı Kanunun 1 inci maddesi gereğince kıdem tazminatının yıllık miktarı 30 günlük
+asgari ücretin 7.5 katından fazla olamamaktaydı.
+Halen Devlet Memurlarına bir hizmet yılı için ödenmekte olan emeklilik ikramiyesinin hesabında aşağıda belirtilen ödemelerin
+toplamı esas alınmaktadır :
+1 - Aylık Gösterge X Aylık Katsayısı
+
+2 - Ek Gösterge X Aylık Katsayısı
+3 - Kıdem Aylığı Toplam Göstergesi X Aylık Katsayısı
+4 - Taban Aylık Göstergesi X Taban Aylık Katsayısı
+
+5 - En yüksek devlet memuru aylığının (Ek Gösterge Dahil) brüt tutarının her devlet memurunun kendi ek göstergesine göre
+farklılık gösteren oranına tekabül eden miktar
+
+Not :
+5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun
+geçici 4 üncü maddesi uyannca uygulanmasına devam olunan mülga ek 70 inci maddesinin birinci fıkrasının (b) bendinde yer alan
+gruplar ve oranlar aşağıdaki şekilde değiştirilmiştir.
+"-Ek göstergesi 8.400 ve daha yüksek olanlarda %255'ine,
+ -Ek göstergesi 7.600 (dahil) - 8.400 (hariç) arasında olanlarda %215'ine,
+ -Ek göstergesi 6.400 (dahil) - 7.600 (hariç) arasında olanlarda % 195'ine,
+ -Ek göstergesi 4.800 (dahil) - 6.400 (hariç) arasında olanlarda %165'ine,
+ -Ek göstergesi 3.600 (dahil) - 4.800 (hariç) arasında olanlarda %145'ine,
+ -Ek göstergesi 2.200 (dahil) - 3.600 (hariç) arasında olanlarda %85'ine,
+ -Diğerlerinde %55'ine,"
+oranı uygulanacaktır.
+Bu itibarla en yüksek devlet memuruna bir hizmet yılı için ödenen emeklilik ikramiyesi aşağıdaki şekilde hesaplanmaktadır ;
+
+01.07.2026 tarihi itibarıyla :
+
+1 - Aylık Göstergesi: 1500, Aylık Katsayısı :
+
+1500                            x              1,575512           =   2.363,268
+                                                                     12.604,096
+2- Ek Göstergesi : 8000, Aylık Katsayısı :
+                                                                        787,756
+8000                            x              1,575512           =  25.794,915
+
+3- Kıdem Aylığı Toplam Göstergesi : 500, Aylık Katsayısı:             9.500,000
+                                                                     14.967,364
+500                             x              1,575512           =  32.179,833
+
+4- Taban Aylığı Göstergesi : 1000, Taban Aylık Katsayısı :
+
+1000                            x              25,794915          =
+
+5- (Aylık Gösterge+Ek Gösterge) X Aylık Katsayısı X 2,15 (% 215)
+
+1500                            +              8000               =
+
+9500                            x              1,575512           =
+
+14.967,364                      x              2,15 (%215)        =
+
+= 2.363,268 + 12.604,096 +                     787,756 + 25.794,915 + 32.179,833
+
+= 73.729,87
+
