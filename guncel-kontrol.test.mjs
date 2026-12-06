@@ -32,7 +32,7 @@ test('SGK tavanı: kat kanundan, günlük kuruş yuvarlaması', () => { assert.e
 test('kanun kuralları metinde; metin değişirse yakalanır', () => {
   assert.deepEqual(o.kuralDenetle(mev), []);
   assert.equal(o.kuralDenetle({ ...mev, 4447: mev[4447].replace('yüzde seksenini', 'yüzde yüzünü') }).length, 1);
-  assert.deepEqual(o.damgaDenetle(t('iskur-odenek.html')), []); assert.equal(o.damgaDenetle(t('iskur-odenek.html').replaceAll('100,28', '110,28')).length, 1); assert.equal(o.damgaDenetle('').length, 1);
+  assert.deepEqual(o.damgaDenetle(t('iskur-odenek.html')), []); assert.equal(o.damgaDenetle(t('iskur-odenek.html').replaceAll('0,00759', '0,00810')).length, 1); assert.equal(o.damgaDenetle('').length, 1);
   assert.equal(o.kuralDenetle({}).length, o.KURALLAR.length);
 });
 test('Resmî Gazete fihristi: belge, mükerrer, yayımlanmamış gün', () => {

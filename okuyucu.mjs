@@ -76,8 +76,8 @@ export const KURALLAR = [
 ];
 export function kuralDenetle(metinler) { return KURALLAR.filter(([no, , re]) => !re.test((metinler[no] || '').replace(/\s+/g, ' '))).map(([no, ad]) => `${no} sayılı Kanun: "${ad}" metinde bulunamadı`); }
 
-/** İŞKUR örnek tablosu (brüt → ödenek → damga → net): %40 ve binde 7,59 hâlâ geçerli mi? (488'in PDF tablosu sürüme göre farklı diziliyor) */
+/** İŞKUR örnek tablosu (brüt, ödenek, damga oranı, net): %40 ve binde 7,59 hâlâ geçerli mi? (488'in PDF tablosu sürüme göre farklı diziliyor) */
 export function damgaDenetle(html) {
-  const r = [...htmlMetni(html).matchAll(/([\d.]+,\d{2}) ([\d.]+,\d{2})(?: ?\(\*\))? ([\d.]+,\d{2}) ([\d.]+,\d{2})/g)].map((m) => m.slice(1).map(sayi)).filter(([b, o]) => Math.abs(b * 0.4 - o) < 0.02);
-  return r.length && r.every(([, o, d, n]) => Math.abs(o * 0.00759 - d) < 0.011 && Math.abs(o - d - n) < 0.011) ? [] : ['İŞKUR örnek tablosunda %40 ödenek ve binde 7,59 damga vergisi doğrulanamadı.'];
+  const r = [...htmlMetni(html).matchAll(/([\d.]+,\d{2}) ([\d.]+,\d{2}) (0,\d{3,6}) ([\d.]+,\d{2})/g)].map((m) => m.slice(1).map(sayi));
+  return r.length && r.every(([b, o, d, n]) => Math.abs(b * 0.4 - o) < 0.02 && d === 0.00759 && Math.abs(o - o * d - n) < 0.011) ? [] : ['İŞKUR örnek tablosunda %40 ödenek ve binde 7,59 damga vergisi doğrulanamadı.'];
 }
