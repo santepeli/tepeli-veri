@@ -44,7 +44,12 @@ test('Resmî Gazete fihristi: belge, mükerrer, yayımlanmamış gün', () => {
 });
 test('OCR sayıları', () => assert.deepEqual([...o.sayilar('günlük 1.101,00 (bin) %38,75 190.000 TL')], [1101, 38.75, 190000]));
 
+test('reeskont tebliği OCR metni; bozuk metin null', () => {
+  assert.deepEqual(o.faizTebligi(t('rg-reeskont-2025-12-20.ocr.txt')), [38.75, 39.75]); assert.equal(o.faizTebligi('yüzde 38.75 ve 39.75'), null);
+});
+
 // SAHTE TEST rakamları
+const teblig = (r, a) => `iskonto faiz oranı yıllık yüzde ${r}, avans işlemlerinde uygulanacak faiz oranı ise yıllık yüzde ${a} olarak`;
 const SB = 40020, SN = 34017, ST = [250000, 500000, 2000000, 7000000], ilan = { tarih: '2026-12-26', url: 'x', metin: 'günlük 1.334,00' };
 const csgb27 = { baslangic: '2027-01-01', bitis: '2027-12-31', brut: SB, net: SN };
 const yazilmaz = (s, re) => { assert.deepEqual(s.yeni, []); assert.match(s.uyarilar.join(' '), re); };
@@ -78,8 +83,9 @@ test('gelir vergisi: iki kaynak aynıysa eklenir; tebliğ yoksa, farklıysa, gec
   assert.deepEqual(k.vergiKarar(l, ST, [b], '2026-12-31'), { yeni: [], uyarilar: [] });
 });
 test('reeskont: yalnız tebliğle doğrulanan satır; tablo bozulursa ya da gecikirse uyarı', () => {
-  const l = T.reeskont.donemler, y = { baslangic: '2026-12-19', reeskont: 30, avans: 31 }, b = { tarih: '2026-12-19', url: 'x', metin: '% 30 ve % 31' };
+  const l = T.reeskont.donemler, y = { baslangic: '2026-12-19', reeskont: 30, avans: 31 }, b = { tarih: '2026-12-19', url: 'x', metin: teblig(30, 31) };
   assert.equal(k.reeskontKarar(l, [...tcmb, y], [b], '2026-12-20').yeni.length, 1);
+  yazilmaz(k.reeskontKarar(l, [...tcmb, y], [{ ...b, metin: teblig(31, 32) }], '2026-12-20'), /doğrulanamadı/);
   yazilmaz(k.reeskontKarar(l, [...tcmb, y], [], '2026-12-20'), /doğrulanamadı/); yazilmaz(k.reeskontKarar(l, tcmb, [b], '2026-12-20'), /karşılığı yok/); yazilmaz(k.reeskontKarar(l, [], [], G), /farklı/);
 });
 test('kanuni faiz: %80, 5 puan kuralı, gazete taranmadan yazılmaz', () => {
@@ -101,7 +107,7 @@ function ortam() {
   const kok = mkdtempSync(join(tmpdir(), 'prova-')), y = (f, s) => writeFileSync(join(kok, f), s);
   y('guncel-veri.json', JSON.stringify(V)); y('durum.json', JSON.stringify(D)); y('kidem-tavani.json', t('kidem-tavani-2026-12.json'));
   const s = { gun: G, csgb: 2026, gvk: 2026, tcmbYeni: false, kapali: false, bozuk: false };
-  const belge = { '2026-12-19': ['r', 'Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti', '% 30,00 ve % 31,00'],
+  const belge = { '2026-12-19': ['r', 'Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti', teblig('30', '31')],
     '2026-12-26': ['a', 'Asgari Ücret Tespit Komisyonu Kararı', 'günlük 1.334,00'], '2026-12-31': ['g', 'Gelir Vergisi Genel Tebliği (Seri No: 999)', '2027 250.000 500.000 2.000.000 7.000.000'] };
   const a = (u, b) => `<a href="${u}">–– ${b}</a>`;
   const kapi = () => { if (s.kapali) throw Object.assign(new Error('zaman aşımı'), { erisim: true }); };

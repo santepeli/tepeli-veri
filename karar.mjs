@@ -1,7 +1,7 @@
 // Karar işlevleri (ağ yok): mevcut veri + okunan kaynaklar + gün → { yeni: [...], uyarilar: [...] }.
 // Kural: yeni değer yalnız bağımsız resmî okumalar aynıysa eklenir; uyarı varsa o türde hiçbir şey yazılmaz.
 // Yayımlanmış bir tutar hiçbir zaman kendiliğinden değişmez.
-import { gunEkle, kurus, sgkTavani, sayilar } from './okuyucu.mjs';
+import { gunEkle, kurus, sgkTavani, sayilar, faizTebligi } from './okuyucu.mjs';
 export const kapsayan = (l, gun) => l.find((d) => d.baslangic <= gun && gun <= d.bitis);
 const son = (l) => l[l.length - 1];
 const ayni = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -55,7 +55,7 @@ export function reeskontKarar(l, tablo, rg, bugun) {
   for (const e of l) { const t = tablo.find((x) => x.baslangic === e.baslangic); if (!t || t.reeskont !== e.reeskont || t.avans !== e.avans) u.push(`TCMB tablosunda ${e.baslangic} satırı yok ya da farklı. Değiştirilmedi.`); }
   const yakin = (t, b) => Math.abs(Date.parse(t) - Date.parse(b)) <= 5 * 864e5;
   for (const t of tablo.filter((x) => x.baslangic > s.baslangic)) {
-    const k = rg.find((b) => yakin(t.baslangic, b.tarih) && sayilar(b.metin || '').has(t.reeskont) && sayilar(b.metin || '').has(t.avans));
+    const k = rg.find((b) => yakin(t.baslangic, b.tarih) && ayni(faizTebligi(b.metin || ''), [t.reeskont, t.avans]));
     if (k) yeni.push({ ...t, kaynaklar: [k.url], eklendi: bugun }); else u.push(`TCMB'de yeni oran ${t.baslangic} %${t.reeskont}/%${t.avans}; Resmî Gazete tebliğiyle doğrulanamadı. Yazılmadı.`);
   }
   for (const b of rg) if (b.tarih > s.baslangic && !yeni.some((t) => yakin(t.baslangic, b.tarih))) u.push(`Resmî Gazete'de faiz kararı var (${b.tarih}, ${b.url}) ama TCMB tablosunda karşılığı yok.`);

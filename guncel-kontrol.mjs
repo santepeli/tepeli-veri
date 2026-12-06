@@ -118,7 +118,7 @@ async function sinama() {
     ['reeskont 20.12.2025', `${RG}/eskiler/2025/12/20251220-12.pdf`, [38.75, 39.75]]];
   let kotu = 0;
   for (const [ad, url, beklenen] of D) {
-    const m = await gercek.belge(url), s = o.sayilar(m), eksik = beklenen.filter((x) => !s.has(x));
+    const m = await gercek.belge(url), s = o.sayilar(m), eksik = beklenen.filter((x) => !s.has(x) && !o.faizTebligi(m)?.includes(x));
     console.log(`${eksik.length ? 'KALDI' : 'GEÇTİ'} OCR ${ad}${eksik.length ? ' eksik: ' + eksik : ''}`);
     if (eksik.length) { kotu++; console.log(m.slice(0, 6000)); }
   }

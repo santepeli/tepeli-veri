@@ -39,6 +39,12 @@ export function tcmbOku(html) {
     .map((m) => ({ baslangic: iso(m[1]), reeskont: sayi(m[2]), avans: sayi(m[3]) })).filter((r) => r.baslangic >= '2005-01-01').sort((a, b) => a.baslangic.localeCompare(b.baslangic));
 }
 
+/** Reeskont tebliği (OCR) → [reeskont, avans] ya da null; oranlar "38,75" ya da "38.75" basılabilir */
+export function faizTebligi(metin) {
+  const m = metin.replace(/\s+/g, ' ').match(/iskonto faiz oranı yıllık (?:yüzde|%) ?(\d{1,2}(?:[.,]\d{1,2})?)\D.{0,20}?avans işlemlerinde uygulanacak faiz oranı ise yıllık (?:yüzde|%) ?(\d{1,2}(?:[.,]\d{1,2})?)/);
+  return m ? [m[1], m[2]].map((x) => Number(x.replace(',', '.'))) : null;
+}
+
 export const GV_ORAN = [0.15, 0.20, 0.27, 0.35, 0.40];
 /** Dilim sınırlarından birikmiş vergiler: tarifede basılı tutarlarla karşılaştırmak için */
 export function birikmisVergi(d) { let t = 0, alt = 0; return d.map((ust, i) => { t = kurus(t + (ust - alt) * GV_ORAN[i]); alt = ust; return t; }); }
