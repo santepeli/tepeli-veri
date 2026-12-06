@@ -13,6 +13,7 @@ import * as o from './okuyucu.mjs';
 import * as k from './karar.mjs';
 
 export const RG = 'https://www.resmigazete.gov.tr', ASGARI = 'https://www.csgb.gov.tr/poco-pages/asgari-ucret/';
+export const ISKUR = 'https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/issizlik-odenegi/';
 export const MEVZUAT = (no) => `https://www.mevzuat.gov.tr/MevzuatMetin/${no === '193' ? '1.4' : '1.5'}.${no}.pdf`;
 class Erisim extends Error {}
 
@@ -94,11 +95,11 @@ export async function kontrol({ kok, bugun, yaz = false, ag = gercek }) {
   await tur('reeskont', async () => k.reeskontKarar(T.reeskont.donemler, o.tcmbOku(await ag.html(k.TCMB)), await belgeler('yasal_faiz', sonu('reeskont').baslangic), bugun));
   await tur('yasal_faiz', async () => {
     if (rapor.reeskont.sonuc !== 'tamam') { if (bugun > o.gunEkle(sonu('yasal_faiz').bitis, 3)) return { yeni: [], uyarilar: ['Kanuni faiz hesaplanamadı: reeskont oranı doğrulanmadı.'] }; throw Object.assign(new Error('reeskont oranı doğrulanmadı'), { erisim: true }); }
-    const kural = o.kuralDenetle({ 5510: '', 4447: '', 488: '', 3095: await mevzuat('3095') }).filter((x) => x.startsWith('3095'));
+    const kural = o.kuralDenetle({ 3095: await mevzuat('3095') }).filter((x) => x.startsWith('3095'));
     return kural.length ? { yeni: [], uyarilar: kural } : k.faizKarar(T.yasal_faiz.donemler, T.reeskont.donemler, durum.rg_taranan, bugun);
   });
   await tur('avukatlik_ucreti', async () => k.avukatlikKarar(T.avukatlik_ucreti.donemler, durum.rg_bulunan.filter((b) => b.tur === 'avukatlik_ucreti'), bugun));
-  await tur('oranlar', async () => { for (const no of ['5510', '4447', '488', '3095']) await mevzuat(no); return { yeni: [], uyarilar: o.kuralDenetle(metinler) }; });
+  await tur('oranlar', async () => { for (const no of ['5510', '4447', '3095']) await mevzuat(no); return { yeni: [], uyarilar: [...o.kuralDenetle(metinler), ...o.damgaDenetle(await ag.html(ISKUR))] }; });
 
   durum.son_kontrol = bugun;
   if (yaz) {

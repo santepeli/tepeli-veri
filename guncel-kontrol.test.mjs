@@ -7,11 +7,11 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import * as o from './okuyucu.mjs';
 import * as k from './karar.mjs';
-import { kontrol, MEVZUAT, ASGARI, RG } from './guncel-kontrol.mjs';
+import { kontrol, MEVZUAT, ASGARI, ISKUR, RG } from './guncel-kontrol.mjs';
 
 const t = (f) => readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'test-veri', f), 'utf8');
 const V = JSON.parse(t('guncel-veri-2026-12.json')), T = V.turler, D = JSON.parse(t('durum-2026-12.json')), G = '2026-12-07';
-const mev = { 193: t('mevzuat-193.txt'), 5510: t('mevzuat-5510.txt'), 4447: t('mevzuat-4447.txt'), 488: t('mevzuat-488.txt'), 3095: t('mevzuat-3095.txt') };
+const mev = { 193: t('mevzuat-193.txt'), 5510: t('mevzuat-5510.txt'), 4447: t('mevzuat-4447.txt'), 3095: t('mevzuat-3095.txt') };
 const tarife = [190000, 400000, 1500000, 5300000], tcmb = o.tcmbOku(t('tcmb-reeskont.html'));
 
 test('ÇSGB sayfası', () => assert.deepEqual(o.asgariOku(t('csgb-asgari-2026.html')), { baslangic: '2026-01-01', bitis: '2026-12-31', brut: 33030, net: 28075.5 }));
@@ -32,7 +32,7 @@ test('SGK tavanı: kat kanundan, günlük kuruş yuvarlaması', () => { assert.e
 test('kanun kuralları metinde; metin değişirse yakalanır', () => {
   assert.deepEqual(o.kuralDenetle(mev), []);
   assert.equal(o.kuralDenetle({ ...mev, 4447: mev[4447].replace('yüzde seksenini', 'yüzde yüzünü') }).length, 1);
-  assert.equal(o.kuralDenetle({ ...mev, 488: mev[488].replaceAll('7,59', '8,10') }).length, 1);
+  assert.deepEqual(o.damgaDenetle(t('iskur-odenek.html')), []); assert.equal(o.damgaDenetle(t('iskur-odenek.html').replaceAll('100,28', '110,28')).length, 1); assert.equal(o.damgaDenetle('').length, 1);
   assert.equal(o.kuralDenetle({}).length, o.KURALLAR.length);
 });
 test('Resmî Gazete fihristi: belge, mükerrer, yayımlanmamış gün', () => {
@@ -116,6 +116,7 @@ function ortam() {
   const ag = {
     html: async (u) => { kapi();
       if (u === ASGARI) return s.bozuk ? '<html>yeni tasarım</html>' : s.csgb === 2026 ? t('csgb-asgari-2026.html') : '01/01/2027 - 31/12/2027 ASGARİ ÜCRETİN NETİNİN HESABI (TL / AY) ASGARİ ÜCRET 40.020,00 SGK NET ASGARİ ÜCRET 34.017,00 ';
+      if (u === ISKUR) return t('iskur-odenek.html');
       if (u === k.TCMB) return t('tcmb-reeskont.html') + (s.tcmbYeni ? ' 19.12.2026 30,00 31,00 son' : '');
       const [, g, m] = u.match(/tarih=([\d-]+)(&mukerrer=1)?/), b = belge[g], key = g.replaceAll('-', '');
       if (g > s.gun) return '<html></html>';

@@ -71,8 +71,13 @@ export const KURALLAR = [
   ['4447', 'İşsizlik ödeneği %40', /brüt kazancının yüzde kırkıdır/],
   ['4447', 'İşsizlik ödeneği tavanı %80', /ücretin brüt tutarının yüzde seksenini geçemez/],
   ['4447', 'İşsizlik ödeneği 600/900/1080 gün', /600 gün sigortalı.*?180 gün.*?900 gün sigortalı.*?240 gün.*?1080 gün sigortalı.*?300 gün/],
-  ['488', 'Damga vergisi binde 7,59', /IV\. Makbuzlar ve diğer kâğıtlar.{0,400}?\(Binde 7,59\)/],
   ['3095', 'Kanuni faiz: reeskontun %80’i', /31 Aralık günü kısa vadeli kredi işlemlerinde uyguladığı reeskont oranının yüzde sekseni/],
   ['3095', 'Kanuni faiz: 30 Haziran 5 puan kuralı', /30 Haziran günü.{0,90}reeskont oranından beş puan veya daha çok farklı ise/],
 ];
 export function kuralDenetle(metinler) { return KURALLAR.filter(([no, , re]) => !re.test((metinler[no] || '').replace(/\s+/g, ' '))).map(([no, ad]) => `${no} sayılı Kanun: "${ad}" metinde bulunamadı`); }
+
+/** İŞKUR örnek tablosu (brüt → ödenek → damga → net): %40 ve binde 7,59 hâlâ geçerli mi? (488'in PDF tablosu sürüme göre farklı diziliyor) */
+export function damgaDenetle(html) {
+  const r = [...htmlMetni(html).matchAll(/([\d.]+,\d{2}) ([\d.]+,\d{2})(?: ?\(\*\))? ([\d.]+,\d{2}) ([\d.]+,\d{2})/g)].map((m) => m.slice(1).map(sayi)).filter(([b, o]) => Math.abs(b * 0.4 - o) < 0.02);
+  return r.length && r.every(([, o, d, n]) => Math.abs(o * 0.00759 - d) < 0.011 && Math.abs(o - d - n) < 0.011) ? [] : ['İŞKUR örnek tablosunda %40 ödenek ve binde 7,59 damga vergisi doğrulanamadı.'];
+}
