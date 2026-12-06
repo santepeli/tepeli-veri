@@ -1,6 +1,6 @@
 {
   "son_kontrol": "2026-12-07",
-  "rg_taranan": "2026-12-05",
+  "rg_taranan": "2026-12-07",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -57,5 +57,39 @@
       "baslik": "Avukatlık Asgari Ücret Tarifesi"
     }
   ],
-  "turler": {}
+  "turler": {
+    "resmi_gazete": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "asgari_ucret": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "sgk_tavani": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "gelir_vergisi": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "reeskont": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "yasal_faiz": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "avukatlik_ucreti": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "tamam"
+    },
+    "oranlar": {
+      "son_basarili": "2026-12-07",
+      "sonuc": "uyari",
+      "aciklama": "488 sayılı Kanun: \"Damga vergisi binde 7,59\" metinde bulunamadı"
+    }
+  }
 }
