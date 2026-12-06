@@ -1,0 +1,63 @@
+# Değişen yasal rakamlar (asgari ücret, SGK tavanı, gelir vergisi, kanuni faiz, avukatlık tarifesi, oranlar; D142).
+# Yeni değer yalnız bağımsız resmî okumalar aynıysa yazılır. Uyuşmazlık, okunamayan sayfa ya da geciken dönem: o türde
+# hiçbir şey yazılmaz, iş kırmızı olur (GitHub bildirimi yalnız hesap sahibine gider). durum.json her çalışmada commit
+# edildiği için depo 60 gün hareketsiz kalmaz ve GitHub zamanlamayı kapatmaz.
+name: guncel
+
+on:
+  schedule:
+    - cron: "40 5 * * 1,4" # bütün yıl pazartesi ve perşembe (08:40 TR)
+    - cron: "40 5 15-31 12 *" # yılbaşı öncesi her gün
+    - cron: "40 5 * 1,7 *" # ocak ve temmuz her gün
+    - cron: "40 5 20-30 6 *" # yıl ortası öncesi her gün
+    - cron: "40 13 22-31 12 *" # 22 Aralık – 10 Ocak günde ikinci kontrol
+    - cron: "40 13 1-10 1 *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.mjs", "test-veri/**", ".github/workflows/guncel.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tavan # tavan.yml ile aynı anda commit etmesin
+  cancel-in-progress: false
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main # kuyrukta beklediyse en son hâl
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 20
+      - name: PDF okuyucu ve OCR
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr tesseract-ocr-tur
+      - name: Testler
+        run: node --test
+      - name: OCR sınaması (gerçek Resmî Gazete belgeleri)
+        if: github.event_name != 'schedule'
+        run: node guncel-kontrol.mjs --sinama
+      - name: Resmî kaynak kontrolü
+        id: guncel
+        run: node guncel-kontrol.mjs --yaz
+      - name: Kıdem tavanı (ocak ve temmuz dışında; o aylarda tavan.yml her gün bakar)
+        if: ${{ !cancelled() && steps.guncel.outcome != 'skipped' }}
+        run: |
+          case "$(date +%m)" in 01|07) echo "tavan.yml bakıyor"; exit 0;; esac
+          node tavan-kontrol.mjs --yaz
+      - name: Commit
+        if: ${{ !cancelled() && steps.guncel.outcome != 'skipped' }}
+        run: |
+          git add guncel-veri.json durum.json kidem-tavani.json
+          if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+          mesaj="Kontrol: değişen rakam yok"
+          git diff --cached --quiet -- guncel-veri.json kidem-tavani.json || mesaj="Yeni dönem: resmî kaynaklar aynı"
+          git config user.name "guncel-kontrol"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$mesaj"
+          git push

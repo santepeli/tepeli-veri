@@ -1,0 +1,35 @@
+{
+  "aciklama": "Kıdem tazminatı tavanı (1475 sayılı İş Kanunu m.14/13): en yüksek devlet memuruna bir hizmet yılı için ödenecek azami emeklilik ikramiyesi. Tavan, iş sözleşmesinin sona erdiği (çıkış) tarihin dönemine göre uygulanır. Tutarlar brüttür.",
+  "son_kontrol": "2026-12-04",
+  "kaynaklar": {
+    "csgb-tablo": {
+      "ad": "T.C. Çalışma ve Sosyal Güvenlik Bakanlığı, Kıdem tazminatı tavanı tablosu (1980–2026)",
+      "url": "https://csgb.gov.tr/Media/ydelgoxf/kidem-tazminati-yillar-1980-2026.pdf"
+    },
+    "csgb-asgari-2026": {
+      "ad": "T.C. Çalışma ve Sosyal Güvenlik Bakanlığı, 2026 yılında geçerli asgari ücret duyurusu (23.12.2025)",
+      "url": "https://www.csgb.gov.tr/adsp/haberler/23122025/"
+    },
+    "csgb-2026-2": {
+      "ad": "T.C. Çalışma ve Sosyal Güvenlik Bakanlığı, Kıdem tazminatı hesap tablosu, 01.07.2026 dönemi",
+      "url": "https://csgb.gov.tr/Media/5vuhphpb/k%C4%B1dem-tazminat%C4%B1-2026_temmuz-d%C3%B6nem.pdf"
+    }
+  },
+  "donemler": [
+    { "baslangic": "2023-01-01", "bitis": "2023-06-30", "tavan": 19982.83, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2023-07-01", "bitis": "2023-12-31", "tavan": 23489.83, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2024-01-01", "bitis": "2024-06-30", "tavan": 35058.58, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2024-07-01", "bitis": "2024-12-31", "tavan": 41828.42, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2025-01-01", "bitis": "2025-06-30", "tavan": 46655.43, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2025-07-01", "bitis": "2025-12-31", "tavan": 53919.68, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2026-01-01", "bitis": "2026-06-30", "tavan": 64948.77, "kaynak": "csgb-tablo", "dogrulanmadi": false },
+    { "baslangic": "2026-07-01", "bitis": "2026-12-31", "tavan": 73729.87, "kaynak": "csgb-2026-2", "not": "Hazine ve Maliye Bakanlığı Kamu Mali Yönetim ve Dönüşüm Genel Müdürlüğü 5 sıra no.lu genelgesi (Temmuz 2026) katsayılarıyla; ÇSGB tablosunda aynı tutar.", "dogrulanmadi": false }
+  ],
+  "asgari_ucret": [
+    { "baslangic": "2026-01-01", "bitis": "2026-12-31", "brut": 33030.00, "net": 28075.50, "kaynak": "csgb-asgari-2026", "not": "Asgari Ücret Tespit Komisyonu 23.12.2025 tarih ve 2025/1 sayılı kararı (Resmî Gazete 26.12.2025, sayı 33119). Referans ve uyarı için kullanılır, hesaba girmez." }
+  ],
+  "oranlar": {
+    "damga_vergisi": 0.00759,
+    "damga_kaynak": { "ad": "488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo IV-1-b (binde 7,59)", "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.488.pdf" }
+  }
+}

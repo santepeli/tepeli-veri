@@ -1,0 +1,61 @@
+{
+  "son_kontrol": "2026-12-07",
+  "rg_taranan": "2026-12-05",
+  "rg_bulunan": [
+    {
+      "tarih": "2025-12-20",
+      "tur": "yasal_faiz",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251220-12.pdf",
+      "baslik": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti"
+    },
+    {
+      "tarih": "2025-12-26",
+      "tur": "asgari_ucret",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-6.pdf",
+      "baslik": "Asgari Ücret Tespit Komisyonu Kararı"
+    },
+    {
+      "tarih": "2025-12-31",
+      "tur": "gelir_vergisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251231M5-30.pdf",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No:332)"
+    },
+    {
+      "tarih": "2026-01-08",
+      "tur": "avukatlik_ucreti",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/01/20260108-19.htm",
+      "baslik": "Avukatlık Asgari Ücret Tarifesinde Değişiklik Yapılmasına Dair Tarife"
+    },
+    {
+      "tarih": "2026-03-28",
+      "tur": "avukatlik_ucreti",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/03/20260328-4.htm",
+      "baslik": "Avukatlık Asgari Ücret Tarifesinde Değişiklik Yapılmasına Dair Tarife"
+    },
+    {
+      "tarih": "2026-07-04",
+      "tur": "gelir_vergisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-16.htm",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 326)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 335)"
+    },
+    {
+      "tarih": "2026-07-04",
+      "tur": "gelir_vergisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-14.htm",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 333)"
+    },
+    {
+      "tarih": "2026-07-04",
+      "tur": "gelir_vergisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-15.htm",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 334)"
+    },
+    {
+      "tarih": "2026-11-03",
+      "tur": "avukatlik_ucreti",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261103-3.htm",
+      "baslik": "Avukatlık Asgari Ücret Tarifesi"
+    }
+  ],
+  "turler": {}
+}

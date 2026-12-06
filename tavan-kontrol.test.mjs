@@ -8,7 +8,8 @@ import { tabloOku, donemOku, tavanHesapla, karar, veriyeEkle, pdfBaglantilari, d
 
 const k = dirname(fileURLToPath(import.meta.url));
 const oku = (f) => readFileSync(join(k, 'test-veri', f), 'utf8');
-const veri = JSON.parse(readFileSync(join(k, 'kidem-tavani.json'), 'utf8'));
+// veri de o günün kopyası: canlı dosya Ocak'ta büyüyünce eski belge örnekleriyle karşılaştırma bozulmasın (D142)
+const veri = JSON.parse(oku('kidem-tavani-2026-12.json'));
 const tablo = tabloOku(oku('csgb-yillar.txt'));
 const temmuz = donemOku(oku('csgb-donem-2026-07.txt'));
 

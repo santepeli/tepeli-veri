@@ -1,0 +1,532 @@
+{
+  "surum": 1,
+  "aciklama": "Türkiye: iş hukuku hesaplarında kullanılan, zamanla değişen yasal rakamlar. Yeni dönem yalnız bağımsız resmî okumalar aynıysa eklenir. Son kontrol günü: durum.json. Bilgi amaçlıdır.",
+  "degisti": "2026-12-07",
+  "turler": {
+    "asgari_ucret": {
+      "aciklama": "Aylık brüt ve net asgari ücret (TL; 2022 öncesi net AGİ dahil, bekâr)",
+      "yontem": "otomatik: ÇSGB = Resmî Gazete kararı",
+      "donemler": [
+        {
+          "baslangic": "2010-01-01",
+          "bitis": "2010-06-30",
+          "brut": 729,
+          "net": 576.57,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2010-07-01",
+          "bitis": "2010-12-31",
+          "brut": 760.5,
+          "net": 599.12,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2011-01-01",
+          "bitis": "2011-06-30",
+          "brut": 796.5,
+          "net": 629.96,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2011-07-01",
+          "bitis": "2011-12-31",
+          "brut": 837,
+          "net": 658.95,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2012-01-01",
+          "bitis": "2012-06-30",
+          "brut": 886.5,
+          "net": 701.13,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2012-07-01",
+          "bitis": "2012-12-31",
+          "brut": 940.5,
+          "net": 739.79,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2013-01-01",
+          "bitis": "2013-06-30",
+          "brut": 978.6,
+          "net": 773.01,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2013-07-01",
+          "bitis": "2013-12-31",
+          "brut": 1021.5,
+          "net": 803.68,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2014-01-01",
+          "bitis": "2014-06-30",
+          "brut": 1071,
+          "net": 846,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2014-07-01",
+          "bitis": "2014-12-31",
+          "brut": 1134,
+          "net": 891.03,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2015-01-01",
+          "bitis": "2015-06-30",
+          "brut": 1201.5,
+          "net": 949.07,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2015-07-01",
+          "bitis": "2015-12-31",
+          "brut": 1273.5,
+          "net": 1000.54,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2016-01-01",
+          "bitis": "2016-12-31",
+          "brut": 1647,
+          "net": 1300.99,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2017-01-01",
+          "bitis": "2017-12-31",
+          "brut": 1777.5,
+          "net": 1404.06,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2018-01-01",
+          "bitis": "2018-12-31",
+          "brut": 2029.5,
+          "net": 1603.12,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2019-01-01",
+          "bitis": "2019-12-31",
+          "brut": 2558.4,
+          "net": 2020.9,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2020-01-01",
+          "bitis": "2020-12-31",
+          "brut": 2943,
+          "net": 2324.71,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2021-01-01",
+          "bitis": "2021-12-31",
+          "brut": 3577.5,
+          "net": 2825.9,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2022-01-01",
+          "bitis": "2022-06-30",
+          "brut": 5004,
+          "net": 4253.4,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2022-07-01",
+          "bitis": "2022-12-31",
+          "brut": 6471,
+          "net": 5500.35,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2023-01-01",
+          "bitis": "2023-06-30",
+          "brut": 10008,
+          "net": 8506.8,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2023-07-01",
+          "bitis": "2023-12-31",
+          "brut": 13414.5,
+          "net": 11402.32,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2024-01-01",
+          "bitis": "2024-12-31",
+          "brut": 20002.5,
+          "net": 17002.12,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "brut": 26005.5,
+          "net": 22104.67,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "brut": 33030,
+          "net": 28075.5,
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/",
+            "https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-6.pdf"
+          ],
+          "rg_tarih": "2025-12-26"
+        }
+      ]
+    },
+    "sgk_tavani": {
+      "aciklama": "Aylık prime esas kazanç üst sınırı (TL)",
+      "yontem": "otomatik: brüt asgari ücret × 5510 m.82 katı",
+      "donemler": [
+        {
+          "baslangic": "2022-01-01",
+          "bitis": "2022-06-30",
+          "tavan": 37530,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2022-07-01",
+          "bitis": "2022-12-31",
+          "tavan": 48532.5,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2023-01-01",
+          "bitis": "2023-06-30",
+          "tavan": 75060,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2023-07-01",
+          "bitis": "2023-12-31",
+          "tavan": 100608.9,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2024-01-01",
+          "bitis": "2024-12-31",
+          "tavan": 150018.9,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "tavan": 195041.4,
+          "kat": 7.5,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        },
+        {
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "tavan": 297270,
+          "kat": 9,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+          ]
+        }
+      ]
+    },
+    "gelir_vergisi": {
+      "aciklama": "Ücret gelirleri tarifesinin dilim üst sınırları (TL)",
+      "oranlar": [
+        0.15,
+        0.2,
+        0.27,
+        0.35,
+        0.4
+      ],
+      "yontem": "otomatik: GVK m.103 = Gelir Vergisi Genel Tebliği",
+      "donemler": [
+        {
+          "yil": 2022,
+          "baslangic": "2022-01-01",
+          "bitis": "2022-12-31",
+          "dilimler": [
+            32000,
+            70000,
+            250000,
+            880000
+          ],
+          "kaynaklar": [
+            "https://www.resmigazete.gov.tr/eskiler/2021/12/20211221-16.htm"
+          ]
+        },
+        {
+          "yil": 2023,
+          "baslangic": "2023-01-01",
+          "bitis": "2023-12-31",
+          "dilimler": [
+            70000,
+            150000,
+            550000,
+            1900000
+          ],
+          "kaynaklar": [
+            "https://www.resmigazete.gov.tr/eskiler/2022/12/20221230M2-13.htm"
+          ]
+        },
+        {
+          "yil": 2024,
+          "baslangic": "2024-01-01",
+          "bitis": "2024-12-31",
+          "dilimler": [
+            110000,
+            230000,
+            870000,
+            3000000
+          ],
+          "kaynaklar": [
+            "https://www.resmigazete.gov.tr/eskiler/2023/12/20231230M2-12.pdf"
+          ]
+        },
+        {
+          "yil": 2025,
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "dilimler": [
+            158000,
+            330000,
+            1200000,
+            4300000
+          ],
+          "kaynaklar": [
+            "https://www.resmigazete.gov.tr/eskiler/2024/12/20241230M2-12.htm"
+          ]
+        },
+        {
+          "yil": 2026,
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "dilimler": [
+            190000,
+            400000,
+            1500000,
+            5300000
+          ],
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.193.pdf",
+            "https://www.resmigazete.gov.tr/eskiler/2025/12/20251231M5-30.pdf"
+          ]
+        }
+      ]
+    },
+    "reeskont": {
+      "aciklama": "TCMB reeskont ve avans faiz oranı (yüzde, yürürlük gününden)",
+      "yontem": "otomatik: TCMB tablosu = Resmî Gazete tebliği",
+      "donemler": [
+        {
+          "baslangic": "2023-12-01",
+          "reeskont": 40.75,
+          "avans": 41.75,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2023-12-23",
+          "reeskont": 43.25,
+          "avans": 44.25,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2024-04-01",
+          "reeskont": 50.75,
+          "avans": 51.75,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2024-12-28",
+          "reeskont": 48.25,
+          "avans": 49.25,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2025-03-08",
+          "reeskont": 43.25,
+          "avans": 44.25,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2025-09-17",
+          "reeskont": 41.25,
+          "avans": 42.25,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        },
+        {
+          "baslangic": "2025-12-20",
+          "reeskont": 38.75,
+          "avans": 39.75,
+          "kaynaklar": [
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        }
+      ]
+    },
+    "yasal_faiz": {
+      "aciklama": "Kanuni faiz, yıllık (3095 m.1)",
+      "yontem": "otomatik: reeskont × %80, 30 Haziran 5 puan kuralı",
+      "donemler": [
+        {
+          "baslangic": "2005-05-01",
+          "bitis": "2005-12-31",
+          "oran": 0.12,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf"
+          ]
+        },
+        {
+          "baslangic": "2006-01-01",
+          "bitis": "2024-05-31",
+          "oran": 0.09,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf"
+          ]
+        },
+        {
+          "baslangic": "2024-06-01",
+          "bitis": "2026-07-30",
+          "oran": 0.24,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf"
+          ]
+        },
+        {
+          "baslangic": "2026-07-31",
+          "bitis": "2026-12-31",
+          "oran": 0.31,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf",
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ]
+        }
+      ]
+    },
+    "avukatlik_ucreti": {
+      "aciklama": "Avukatlık Asgari Ücret Tarifesi: büroda sözlü danışma (TL, KDV hariç)",
+      "yontem": "elle girilir; yeni tarife çıkınca iş hata verir",
+      "donemler": [
+        {
+          "baslangic": "2026-11-03",
+          "ilk_saat": 5500,
+          "sonraki_saat": 2400,
+          "rg_tarih": "2026-11-03",
+          "kaynaklar": [
+            "https://www.resmigazete.gov.tr/eskiler/2026/11/20261103-3-1.pdf"
+          ]
+        }
+      ]
+    },
+    "oranlar": {
+      "aciklama": "Hesaplarda kullanılan oranlar",
+      "yontem": "elle girilir; kanun metni değişirse iş hata verir",
+      "degerler": {
+        "sgk_isci": 0.14,
+        "issizlik_isci": 0.01,
+        "damga_vergisi": 0.00759,
+        "issizlik_odenegi": 0.4,
+        "issizlik_tavani": 0.8
+      },
+      "kaynaklar": [
+        "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+        "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4447.pdf",
+        "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.488.pdf"
+      ]
+    }
+  }
+}
