@@ -72,7 +72,7 @@ export async function kontrol({ kok, bugun, yaz = false, ag = gercek }) {
     d.sonuc = tamam ? 'tamam' : s.uyarilar.length ? 'uyari' : 'ulasilamadi';
     d.aciklama = s.uyarilar.join(' ') || s.erisim || undefined;
     rapor[ad] = { sonuc: d.sonuc, eklenen: tamam ? s.yeni : [], uyarilar: s.uyarilar, erisim: s.erisim };
-    if (tamam && s.yeni.length) { T[ad].donemler = k.ekle(T[ad].donemler, s.yeni); veri.degisti = bugun; return s.yeni; }
+    if (tamam && s.yeni.length) { T[ad].donemler = k.ekle(T[ad].donemler, s.yeni.map((d) => ({ ...d, eklendi: bugun }))); veri.degisti = bugun; return s.yeni; }
     return [];
   };
   // yalnız henüz işlenmemiş belgeler indirilip okunur
