@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-15",
-  "rg_taranan": "2026-12-15",
+  "son_kontrol": "2026-12-16",
+  "rg_taranan": "2026-12-16",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -59,35 +59,35 @@
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-15",
+      "son_basarili": "2026-12-16",
       "sonuc": "tamam"
     }
   }
