@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-16",
-  "rg_taranan": "2026-12-16",
+  "son_kontrol": "2026-12-17",
+  "rg_taranan": "2026-12-17",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -55,39 +55,45 @@
       "tur": "avukatlik_ucreti",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261103-3.htm",
       "baslik": "Avukatlık Asgari Ücret Tarifesi"
+    },
+    {
+      "tarih": "2026-12-17",
+      "tur": "yasal_faiz",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf",
+      "baslik": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti"
     }
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-16",
+      "son_basarili": "2026-12-17",
       "sonuc": "tamam"
     }
   }
