@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-17",
-  "rg_taranan": "2026-12-17",
+  "son_kontrol": "2026-12-18",
+  "rg_taranan": "2026-12-18",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -61,39 +61,45 @@
       "tur": "yasal_faiz",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf",
       "baslik": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti"
+    },
+    {
+      "tarih": "2026-12-18",
+      "tur": "gelir_vergisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)"
     }
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-17",
+      "son_basarili": "2026-12-18",
       "sonuc": "tamam"
     }
   }
