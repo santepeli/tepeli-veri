@@ -76,7 +76,8 @@
     },
     "asgari_ucret": {
       "son_basarili": "2026-12-22",
-      "sonuc": "tamam"
+      "sonuc": "uyari",
+      "aciklama": "ÇSGB 2027-01-01 için brüt 42966 diyor; Resmî Gazete kararında günlük 1432.2 bulunamadı. Yazılmadı."
     },
     "sgk_tavani": {
       "son_basarili": "2026-12-22",
