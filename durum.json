@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-21",
-  "rg_taranan": "2026-12-21",
+  "son_kontrol": "2026-12-22",
+  "rg_taranan": "2026-12-22",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -71,42 +71,36 @@
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-21",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-18 → The operation was aborted due to timeout"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2026-12-21",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/ → UND_ERR_CONNECT_TIMEOUT"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-21",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf → The operation was aborted due to timeout"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-21",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.193.pdf → The operation was aborted due to timeout"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-21",
+      "son_basarili": "2026-12-22",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-21",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf → The operation was aborted due to timeout"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-21",
+      "son_basarili": "2026-12-22",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-19",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf → The operation was aborted due to timeout"
+      "son_basarili": "2026-12-22",
+      "sonuc": "tamam"
     }
   }
 }
