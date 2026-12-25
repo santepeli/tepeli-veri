@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-24",
-  "rg_taranan": "2026-12-24",
+  "son_kontrol": "2026-12-25",
+  "rg_taranan": "2026-12-25",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -67,40 +67,45 @@
       "tur": "gelir_vergisi",
       "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
       "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)"
+    },
+    {
+      "tarih": "2026-12-25",
+      "tur": "asgari_ucret",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf",
+      "baslik": "Asgari Ücret Tespit Komisyonu Kararı"
     }
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2026-12-22",
-      "sonuc": "uyari",
-      "aciklama": "ÇSGB 2027-01-01 için brüt 42966 diyor; Resmî Gazete kararında günlük 1432.2 bulunamadı. Yazılmadı."
+      "son_basarili": "2026-12-25",
+      "sonuc": "tamam"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-24",
+      "son_basarili": "2026-12-25",
       "sonuc": "tamam"
     }
   }

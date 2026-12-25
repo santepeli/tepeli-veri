@@ -1,7 +1,7 @@
 {
   "surum": 1,
   "aciklama": "Türkiye: iş hukuku hesaplarında kullanılan, zamanla değişen yasal rakamlar. Yeni dönem yalnız bağımsız resmî okumalar aynıysa eklenir. Son kontrol günü: durum.json. Bilgi amaçlıdır.",
-  "degisti": "2026-12-17",
+  "degisti": "2026-12-25",
   "turler": {
     "asgari_ucret": {
       "aciklama": "Aylık brüt ve net asgari ücret (TL; 2022 öncesi net AGİ dahil, bekâr)",
@@ -233,6 +233,18 @@
             "https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-6.pdf"
           ],
           "rg_tarih": "2025-12-26"
+        },
+        {
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "brut": 42966,
+          "net": 36521.1,
+          "rg_tarih": "2026-12-25",
+          "kaynaklar": [
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/",
+            "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+          ],
+          "eklendi": "2026-12-25"
         }
       ]
     },
