@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-26",
-  "rg_taranan": "2026-12-26",
+  "son_kontrol": "2026-12-27",
+  "rg_taranan": "2026-12-27",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -77,35 +77,38 @@
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-26",
+      "son_basarili": "2026-12-27",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
       "son_basarili": "2026-12-26",
-      "sonuc": "tamam"
+      "sonuc": "ulasilamadi",
+      "aciklama": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/ → UND_ERR_CONNECT_TIMEOUT"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-26",
+      "son_basarili": "2026-12-27",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-26",
+      "son_basarili": "2026-12-27",
       "sonuc": "tamam"
     },
     "reeskont": {
       "son_basarili": "2026-12-26",
-      "sonuc": "tamam"
+      "sonuc": "ulasilamadi",
+      "aciklama": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari → ETIMEDOUT"
     },
     "yasal_faiz": {
       "son_basarili": "2026-12-26",
-      "sonuc": "tamam"
+      "sonuc": "ulasilamadi",
+      "aciklama": "reeskont oranı doğrulanmadı"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-26",
+      "son_basarili": "2026-12-27",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-26",
+      "son_basarili": "2026-12-27",
       "sonuc": "tamam"
     }
   }
