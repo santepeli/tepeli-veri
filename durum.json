@@ -1,6 +1,6 @@
 {
-  "son_kontrol": "2026-12-29",
-  "rg_taranan": "2026-12-29",
+  "son_kontrol": "2026-12-30",
+  "rg_taranan": "2026-12-30",
   "rg_bulunan": [
     {
       "tarih": "2025-12-20",
@@ -77,35 +77,36 @@
   ],
   "turler": {
     "resmi_gazete": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "asgari_ucret": {
       "son_basarili": "2026-12-29",
-      "sonuc": "tamam"
+      "sonuc": "ulasilamadi",
+      "aciklama": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/ → UND_ERR_CONNECT_TIMEOUT"
     },
     "sgk_tavani": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "gelir_vergisi": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "reeskont": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "yasal_faiz": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "avukatlik_ucreti": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     },
     "oranlar": {
-      "son_basarili": "2026-12-29",
+      "son_basarili": "2026-12-30",
       "sonuc": "tamam"
     }
   }
