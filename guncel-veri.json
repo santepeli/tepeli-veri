@@ -1,7 +1,7 @@
 {
   "surum": 1,
   "aciklama": "Türkiye: iş hukuku hesaplarında kullanılan, zamanla değişen yasal rakamlar. Yeni dönem yalnız bağımsız resmî okumalar aynıysa eklenir. Son kontrol günü: durum.json. Bilgi amaçlıdır.",
-  "degisti": "2026-12-25",
+  "degisti": "2027-01-01",
   "turler": {
     "asgari_ucret": {
       "aciklama": "Aylık brüt ve net asgari ücret (TL; 2022 öncesi net AGİ dahil, bekâr)",
@@ -321,6 +321,18 @@
             "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
             "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
           ]
+        },
+        {
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "tavan": 386694,
+          "kat": 9,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+            "https://www.csgb.gov.tr/poco-pages/asgari-ucret/",
+            "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+          ],
+          "eklendi": "2027-01-01"
         }
       ]
     },
@@ -515,6 +527,17 @@
             "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf",
             "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
           ]
+        },
+        {
+          "baslangic": "2027-01-01",
+          "bitis": "2027-06-30",
+          "oran": 0.294,
+          "reeskont": 36.75,
+          "kaynaklar": [
+            "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf",
+            "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari"
+          ],
+          "eklendi": "2027-01-01"
         }
       ]
     },
