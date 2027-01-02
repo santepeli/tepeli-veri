@@ -87,9 +87,8 @@
       "sonuc": "tamam"
     },
     "asgari_ucret": {
-      "son_basarili": "2027-01-01",
-      "sonuc": "ulasilamadi",
-      "aciklama": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/ → UND_ERR_CONNECT_TIMEOUT"
+      "son_basarili": "2027-01-02",
+      "sonuc": "tamam"
     },
     "sgk_tavani": {
       "son_basarili": "2027-01-02",
@@ -105,7 +104,8 @@
     },
     "yasal_faiz": {
       "son_basarili": "2027-01-02",
-      "sonuc": "tamam"
+      "sonuc": "ulasilamadi",
+      "aciklama": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3095.pdf → UND_ERR_CONNECT_TIMEOUT"
     },
     "avukatlik_ucreti": {
       "son_basarili": "2027-01-02",
